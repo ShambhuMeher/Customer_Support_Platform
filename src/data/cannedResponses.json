@@ -1,0 +1,32 @@
+[
+  {
+    "id": "cr1",
+    "title": "Greeting",
+    "text": "Hi {name}, thanks for reaching out! I'm looking into this for you right now."
+  },
+  {
+    "id": "cr2",
+    "title": "Need more details",
+    "text": "Hi {name}, could you share a few more details (screenshots, steps to reproduce, and your browser/device)? That will help us fix this faster."
+  },
+  {
+    "id": "cr3",
+    "title": "Refund started",
+    "text": "Hi {name}, I've started the refund for you. It usually shows on your statement within 5–7 business days."
+  },
+  {
+    "id": "cr4",
+    "title": "Escalated to engineering",
+    "text": "Hi {name}, I've escalated this to our engineering team. I'll update you as soon as I hear back."
+  },
+  {
+    "id": "cr5",
+    "title": "Issue resolved",
+    "text": "Hi {name}, good news — this should be fixed now. Could you check and let me know if everything works?"
+  },
+  {
+    "id": "cr6",
+    "title": "Closing ticket",
+    "text": "Hi {name}, since we haven't heard back, I'll close this ticket for now. Just reply anytime if you need more help!"
+  }
+]

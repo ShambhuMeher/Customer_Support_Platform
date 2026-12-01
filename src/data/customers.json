@@ -1,0 +1,68 @@
+[
+  {
+    "id": "c1",
+    "name": "Brenda Kim",
+    "email": "brendakim@gmail.com",
+    "phone": "+1 415 555 0132",
+    "company": "Brightwave Studio",
+    "customerSince": "2023-04-12",
+    "tags": [
+      "VIP",
+      "Pro plan"
+    ]
+  },
+  {
+    "id": "c2",
+    "name": "Rahul Verma",
+    "email": "rahul.verma@novatech.io",
+    "phone": "+91 98765 43210",
+    "company": "NovaTech",
+    "customerSince": "2022-08-03",
+    "tags": [
+      "Enterprise"
+    ]
+  },
+  {
+    "id": "c3",
+    "name": "Emily Clark",
+    "email": "emily@greenleaf.co",
+    "phone": "+1 212 555 0198",
+    "company": "GreenLeaf Co.",
+    "customerSince": "2024-01-20",
+    "tags": [
+      "New customer"
+    ]
+  },
+  {
+    "id": "c4",
+    "name": "Daniel Wright",
+    "email": "dan.wright@orbitlabs.com",
+    "phone": "+44 20 7946 0958",
+    "company": "Orbit Labs",
+    "customerSince": "2021-11-05",
+    "tags": [
+      "Enterprise",
+      "VIP"
+    ]
+  },
+  {
+    "id": "c5",
+    "name": "Sofia Rossi",
+    "email": "sofia.rossi@pixelhub.it",
+    "phone": "+39 06 5555 1234",
+    "company": "PixelHub",
+    "customerSince": "2023-09-17",
+    "tags": [
+      "Pro plan"
+    ]
+  },
+  {
+    "id": "c6",
+    "name": "Kenji Tanaka",
+    "email": "kenji@sakuradesign.jp",
+    "phone": "+81 3 5555 6789",
+    "company": "Sakura Design",
+    "customerSince": "2024-06-02",
+    "tags": []
+  }
+]

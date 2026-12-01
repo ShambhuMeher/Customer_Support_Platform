@@ -1,0 +1,795 @@
+[
+  {
+    "id": "AV-981",
+    "customerId": "c1",
+    "subject": "Payment charged twice",
+    "summary": "Customer was charged twice for the same monthly subscription payment and is asking for a refund of the extra charge.",
+    "category": "Billing",
+    "priority": "High",
+    "status": "Open",
+    "agentId": "a4",
+    "unread": true,
+    "createdAt": "2026-12-01T10:30:00",
+    "updatedAt": "2026-12-01T10:32:00",
+    "resolvedAt": null,
+    "messages": [
+      {
+        "id": "m1",
+        "type": "customer",
+        "author": "Brenda Kim",
+        "time": "2026-12-01T10:30:00",
+        "text": "Hi, I was charged twice for my monthly subscription this morning. Can you please check and refund the extra charge?"
+      },
+      {
+        "id": "m2",
+        "type": "system",
+        "author": "System",
+        "time": "2026-12-01T10:32:00",
+        "text": "Ticket assigned to Maria Lopez"
+      }
+    ],
+    "activity": [
+      {
+        "id": "e1",
+        "type": "created",
+        "time": "2026-12-01T10:30:00",
+        "text": "Ticket created by Brenda Kim"
+      },
+      {
+        "id": "e2",
+        "type": "assigned",
+        "time": "2026-12-01T10:32:00",
+        "text": "Assigned to Maria Lopez"
+      }
+    ]
+  },
+  {
+    "id": "AV-982",
+    "customerId": "c2",
+    "subject": "Unable to reset password",
+    "summary": "Customer cannot reset their password because the reset link always shows as expired, even after a fresh link was sent.",
+    "category": "Account & Login",
+    "priority": "Medium",
+    "status": "In Progress",
+    "agentId": "a2",
+    "unread": true,
+    "createdAt": "2026-12-01T08:10:00",
+    "updatedAt": "2026-12-01T09:05:00",
+    "resolvedAt": null,
+    "messages": [
+      {
+        "id": "m1",
+        "type": "customer",
+        "author": "Rahul Verma",
+        "time": "2026-12-01T08:10:00",
+        "text": "The reset password link says 'expired' every time I click it."
+      },
+      {
+        "id": "m2",
+        "type": "agent",
+        "author": "Priya Sharma",
+        "time": "2026-12-01T08:40:00",
+        "text": "Sorry about that, Rahul! I've sent you a fresh link that is valid for 24 hours. Could you try again?"
+      },
+      {
+        "id": "m3",
+        "type": "note",
+        "author": "Priya Sharma",
+        "time": "2026-12-01T08:42:00",
+        "text": "Might be related to the token expiry bug the dev team is fixing."
+      },
+      {
+        "id": "m4",
+        "type": "customer",
+        "author": "Rahul Verma",
+        "time": "2026-12-01T09:05:00",
+        "text": "Still the same error, unfortunately."
+      }
+    ],
+    "activity": [
+      {
+        "id": "e1",
+        "type": "created",
+        "time": "2026-12-01T08:10:00",
+        "text": "Ticket created by Rahul Verma"
+      },
+      {
+        "id": "e2",
+        "type": "assigned",
+        "time": "2026-12-01T08:15:00",
+        "text": "Assigned to Priya Sharma"
+      },
+      {
+        "id": "e3",
+        "type": "reply",
+        "time": "2026-12-01T08:40:00",
+        "text": "Priya Sharma replied to the customer"
+      },
+      {
+        "id": "e4",
+        "type": "note",
+        "time": "2026-12-01T08:42:00",
+        "text": "Priya Sharma added an internal note"
+      }
+    ]
+  },
+  {
+    "id": "AV-983",
+    "customerId": "c3",
+    "subject": "App crashes on checkout",
+    "summary": "The mobile app crashes when the customer taps 'Pay now', so their customers cannot complete any orders.",
+    "category": "Technical Issue",
+    "priority": "Urgent",
+    "status": "Open",
+    "agentId": "a3",
+    "unread": true,
+    "createdAt": "2026-12-01T11:20:00",
+    "updatedAt": "2026-12-01T11:25:00",
+    "resolvedAt": null,
+    "messages": [
+      {
+        "id": "m1",
+        "type": "customer",
+        "author": "Emily Clark",
+        "time": "2026-12-01T11:20:00",
+        "text": "Your mobile app closes as soon as I tap 'Pay now'. Our customers can't place any orders!"
+      },
+      {
+        "id": "m2",
+        "type": "system",
+        "author": "System",
+        "time": "2026-12-01T11:25:00",
+        "text": "Priority changed from High to Urgent"
+      }
+    ],
+    "activity": [
+      {
+        "id": "e1",
+        "type": "created",
+        "time": "2026-12-01T11:20:00",
+        "text": "Ticket created by Emily Clark"
+      },
+      {
+        "id": "e2",
+        "type": "assigned",
+        "time": "2026-12-01T11:22:00",
+        "text": "Assigned to Alex Carter"
+      },
+      {
+        "id": "e3",
+        "type": "priority",
+        "time": "2026-12-01T11:25:00",
+        "text": "Priority changed from High to Urgent"
+      }
+    ]
+  },
+  {
+    "id": "AV-984",
+    "customerId": "c4",
+    "subject": "Invoice not downloadable",
+    "summary": "Customer cannot download invoices from the billing page. Agent asked which browser they use.",
+    "category": "Billing",
+    "priority": "Low",
+    "status": "Waiting for Customer",
+    "agentId": "a4",
+    "unread": false,
+    "createdAt": "2026-11-30T14:00:00",
+    "updatedAt": "2026-11-30T15:10:00",
+    "resolvedAt": null,
+    "messages": [
+      {
+        "id": "m1",
+        "type": "customer",
+        "author": "Daniel Wright",
+        "time": "2026-11-30T14:00:00",
+        "text": "When I click 'Download invoice' nothing happens."
+      },
+      {
+        "id": "m2",
+        "type": "agent",
+        "author": "Maria Lopez",
+        "time": "2026-11-30T15:05:00",
+        "text": "Hi Daniel, could you tell me which browser you are using? I'll also email you the invoice as a PDF in the meantime."
+      },
+      {
+        "id": "m3",
+        "type": "system",
+        "author": "System",
+        "time": "2026-11-30T15:10:00",
+        "text": "Status changed from Open to Waiting for Customer"
+      }
+    ],
+    "activity": [
+      {
+        "id": "e1",
+        "type": "created",
+        "time": "2026-11-30T14:00:00",
+        "text": "Ticket created by Daniel Wright"
+      },
+      {
+        "id": "e2",
+        "type": "assigned",
+        "time": "2026-11-30T14:20:00",
+        "text": "Assigned to Maria Lopez"
+      },
+      {
+        "id": "e3",
+        "type": "reply",
+        "time": "2026-11-30T15:05:00",
+        "text": "Maria Lopez replied to the customer"
+      },
+      {
+        "id": "e4",
+        "type": "status",
+        "time": "2026-11-30T15:10:00",
+        "text": "Status changed from Open to Waiting for Customer"
+      }
+    ]
+  },
+  {
+    "id": "AV-985",
+    "customerId": "c5",
+    "subject": "Subscription auto-renewed unexpectedly",
+    "summary": "Subscription renewed automatically even though the customer turned off auto-renew last month.",
+    "category": "Subscription",
+    "priority": "High",
+    "status": "In Progress",
+    "agentId": "a1",
+    "unread": false,
+    "createdAt": "2026-11-30T10:00:00",
+    "updatedAt": "2026-11-30T16:30:00",
+    "resolvedAt": null,
+    "messages": [
+      {
+        "id": "m1",
+        "type": "customer",
+        "author": "Sofia Rossi",
+        "time": "2026-11-30T10:00:00",
+        "text": "I turned off auto-renew last month but I was still charged for a new year."
+      },
+      {
+        "id": "m2",
+        "type": "agent",
+        "author": "John Doe",
+        "time": "2026-11-30T10:45:00",
+        "text": "Hi Sofia, I'm checking your billing history now. I'll get back to you shortly."
+      },
+      {
+        "id": "m3",
+        "type": "customer",
+        "author": "Sofia Rossi",
+        "time": "2026-11-30T16:30:00",
+        "text": "Thanks John, waiting for your update."
+      }
+    ],
+    "activity": [
+      {
+        "id": "e1",
+        "type": "created",
+        "time": "2026-11-30T10:00:00",
+        "text": "Ticket created by Sofia Rossi"
+      },
+      {
+        "id": "e2",
+        "type": "assigned",
+        "time": "2026-11-30T10:10:00",
+        "text": "Assigned to John Doe"
+      },
+      {
+        "id": "e3",
+        "type": "status",
+        "time": "2026-11-30T10:40:00",
+        "text": "Status changed from Open to In Progress"
+      },
+      {
+        "id": "e4",
+        "type": "reply",
+        "time": "2026-11-30T10:45:00",
+        "text": "John Doe replied to the customer"
+      }
+    ]
+  },
+  {
+    "id": "AV-986",
+    "customerId": "c6",
+    "subject": "Email verification link expired",
+    "summary": "Email verification link had expired. A new link was sent and the customer confirmed it works.",
+    "category": "Account & Login",
+    "priority": "Medium",
+    "status": "Resolved",
+    "agentId": "a2",
+    "unread": false,
+    "createdAt": "2026-11-29T09:00:00",
+    "updatedAt": "2026-12-01T09:30:00",
+    "resolvedAt": "2026-12-01T09:30:00",
+    "messages": [
+      {
+        "id": "m1",
+        "type": "customer",
+        "author": "Kenji Tanaka",
+        "time": "2026-11-29T09:00:00",
+        "text": "My verification email link has expired. Can you send a new one?"
+      },
+      {
+        "id": "m2",
+        "type": "agent",
+        "author": "Priya Sharma",
+        "time": "2026-11-29T09:20:00",
+        "text": "Done! A new verification email is on its way."
+      },
+      {
+        "id": "m3",
+        "type": "customer",
+        "author": "Kenji Tanaka",
+        "time": "2026-12-01T09:25:00",
+        "text": "It works now, thank you!"
+      },
+      {
+        "id": "m4",
+        "type": "system",
+        "author": "System",
+        "time": "2026-12-01T09:30:00",
+        "text": "Status changed from In Progress to Resolved"
+      }
+    ],
+    "activity": [
+      {
+        "id": "e1",
+        "type": "created",
+        "time": "2026-11-29T09:00:00",
+        "text": "Ticket created by Kenji Tanaka"
+      },
+      {
+        "id": "e2",
+        "type": "assigned",
+        "time": "2026-11-29T09:05:00",
+        "text": "Assigned to Priya Sharma"
+      },
+      {
+        "id": "e3",
+        "type": "reply",
+        "time": "2026-11-29T09:20:00",
+        "text": "Priya Sharma replied to the customer"
+      },
+      {
+        "id": "e4",
+        "type": "resolved",
+        "time": "2026-12-01T09:30:00",
+        "text": "Status changed from In Progress to Resolved"
+      }
+    ]
+  },
+  {
+    "id": "AV-987",
+    "customerId": "c1",
+    "subject": "Slow loading dashboard",
+    "summary": "Dashboard was very slow to load. A slow database query was fixed and performance is back to normal.",
+    "category": "Technical Issue",
+    "priority": "Medium",
+    "status": "Resolved",
+    "agentId": "a3",
+    "unread": false,
+    "createdAt": "2026-11-27T13:00:00",
+    "updatedAt": "2026-11-28T10:00:00",
+    "resolvedAt": "2026-11-28T10:00:00",
+    "messages": [
+      {
+        "id": "m1",
+        "type": "customer",
+        "author": "Brenda Kim",
+        "time": "2026-11-27T13:00:00",
+        "text": "The dashboard takes almost a minute to load."
+      },
+      {
+        "id": "m2",
+        "type": "agent",
+        "author": "Alex Carter",
+        "time": "2026-11-27T14:10:00",
+        "text": "We found a slow database query and deployed a fix. It should load in a few seconds now."
+      },
+      {
+        "id": "m3",
+        "type": "system",
+        "author": "System",
+        "time": "2026-11-28T10:00:00",
+        "text": "Status changed from In Progress to Resolved"
+      }
+    ],
+    "activity": [
+      {
+        "id": "e1",
+        "type": "created",
+        "time": "2026-11-27T13:00:00",
+        "text": "Ticket created by Brenda Kim"
+      },
+      {
+        "id": "e2",
+        "type": "assigned",
+        "time": "2026-11-27T13:10:00",
+        "text": "Assigned to Alex Carter"
+      },
+      {
+        "id": "e3",
+        "type": "reply",
+        "time": "2026-11-27T14:10:00",
+        "text": "Alex Carter replied to the customer"
+      },
+      {
+        "id": "e4",
+        "type": "resolved",
+        "time": "2026-11-28T10:00:00",
+        "text": "Status changed from In Progress to Resolved"
+      }
+    ]
+  },
+  {
+    "id": "AV-988",
+    "customerId": "c2",
+    "subject": "Refund request for last month",
+    "summary": "Customer wants a refund for last month because of the outage. Agent offered account credit and is waiting for confirmation.",
+    "category": "Billing",
+    "priority": "High",
+    "status": "Waiting for Customer",
+    "agentId": "a4",
+    "unread": false,
+    "createdAt": "2026-11-30T18:00:00",
+    "updatedAt": "2026-12-01T07:45:00",
+    "resolvedAt": null,
+    "messages": [
+      {
+        "id": "m1",
+        "type": "customer",
+        "author": "Rahul Verma",
+        "time": "2026-11-30T18:00:00",
+        "text": "We didn't use the product last month because of the outage. Can we get a refund?"
+      },
+      {
+        "id": "m2",
+        "type": "agent",
+        "author": "Maria Lopez",
+        "time": "2026-12-01T07:40:00",
+        "text": "Hi Rahul, we can offer a credit for those days. Could you confirm the account email it should go to?"
+      }
+    ],
+    "activity": [
+      {
+        "id": "e1",
+        "type": "created",
+        "time": "2026-11-30T18:00:00",
+        "text": "Ticket created by Rahul Verma"
+      },
+      {
+        "id": "e2",
+        "type": "assigned",
+        "time": "2026-11-30T18:30:00",
+        "text": "Assigned to Maria Lopez"
+      },
+      {
+        "id": "e3",
+        "type": "reply",
+        "time": "2026-12-01T07:40:00",
+        "text": "Maria Lopez replied to the customer"
+      },
+      {
+        "id": "e4",
+        "type": "status",
+        "time": "2026-12-01T07:45:00",
+        "text": "Status changed from Open to Waiting for Customer"
+      }
+    ]
+  },
+  {
+    "id": "AV-989",
+    "customerId": "c3",
+    "subject": "Cannot change payment method",
+    "summary": "The 'Update card' button is disabled in billing settings, so the customer cannot change their payment method.",
+    "category": "Billing",
+    "priority": "Medium",
+    "status": "Open",
+    "agentId": null,
+    "unread": true,
+    "createdAt": "2026-12-01T09:50:00",
+    "updatedAt": "2026-12-01T09:50:00",
+    "resolvedAt": null,
+    "messages": [
+      {
+        "id": "m1",
+        "type": "customer",
+        "author": "Emily Clark",
+        "time": "2026-12-01T09:50:00",
+        "text": "The 'Update card' button is greyed out in billing settings."
+      }
+    ],
+    "activity": [
+      {
+        "id": "e1",
+        "type": "created",
+        "time": "2026-12-01T09:50:00",
+        "text": "Ticket created by Emily Clark"
+      }
+    ]
+  },
+  {
+    "id": "AV-990",
+    "customerId": "c4",
+    "subject": "Error 500 when exporting data",
+    "summary": "Exporting reports to CSV returns Error 500. Customer needs the export urgently for a board meeting.",
+    "category": "Technical Issue",
+    "priority": "Urgent",
+    "status": "In Progress",
+    "agentId": "a1",
+    "unread": false,
+    "createdAt": "2026-11-30T20:10:00",
+    "updatedAt": "2026-12-01T10:05:00",
+    "resolvedAt": null,
+    "messages": [
+      {
+        "id": "m1",
+        "type": "customer",
+        "author": "Daniel Wright",
+        "time": "2026-11-30T20:10:00",
+        "text": "Exporting our reports to CSV gives 'Error 500'. We need these for a board meeting tomorrow."
+      },
+      {
+        "id": "m2",
+        "type": "agent",
+        "author": "John Doe",
+        "time": "2026-11-30T20:30:00",
+        "text": "Hi Daniel, I've escalated this to our engineers. I'll keep you posted."
+      },
+      {
+        "id": "m3",
+        "type": "note",
+        "author": "John Doe",
+        "time": "2026-12-01T10:05:00",
+        "text": "Engineering says the fix will be deployed today around 3 PM."
+      }
+    ],
+    "activity": [
+      {
+        "id": "e1",
+        "type": "created",
+        "time": "2026-11-30T20:10:00",
+        "text": "Ticket created by Daniel Wright"
+      },
+      {
+        "id": "e2",
+        "type": "assigned",
+        "time": "2026-11-30T20:15:00",
+        "text": "Assigned to John Doe"
+      },
+      {
+        "id": "e3",
+        "type": "reply",
+        "time": "2026-11-30T20:30:00",
+        "text": "John Doe replied to the customer"
+      },
+      {
+        "id": "e4",
+        "type": "note",
+        "time": "2026-12-01T10:05:00",
+        "text": "John Doe added an internal note"
+      }
+    ]
+  },
+  {
+    "id": "AV-991",
+    "customerId": "c5",
+    "subject": "How to add team members?",
+    "summary": "Customer asked how to invite team members. Agent shared the steps and the ticket was closed.",
+    "category": "Account & Login",
+    "priority": "Low",
+    "status": "Closed",
+    "agentId": "a2",
+    "unread": false,
+    "createdAt": "2026-11-24T10:00:00",
+    "updatedAt": "2026-11-26T09:00:00",
+    "resolvedAt": "2026-11-25T11:00:00",
+    "messages": [
+      {
+        "id": "m1",
+        "type": "customer",
+        "author": "Sofia Rossi",
+        "time": "2026-11-24T10:00:00",
+        "text": "How can I invite my colleagues to our workspace?"
+      },
+      {
+        "id": "m2",
+        "type": "agent",
+        "author": "Priya Sharma",
+        "time": "2026-11-24T10:25:00",
+        "text": "Go to Settings → Team → Invite member and enter their email. That's it!"
+      },
+      {
+        "id": "m3",
+        "type": "system",
+        "author": "System",
+        "time": "2026-11-26T09:00:00",
+        "text": "Status changed from Resolved to Closed"
+      }
+    ],
+    "activity": [
+      {
+        "id": "e1",
+        "type": "created",
+        "time": "2026-11-24T10:00:00",
+        "text": "Ticket created by Sofia Rossi"
+      },
+      {
+        "id": "e2",
+        "type": "reply",
+        "time": "2026-11-24T10:25:00",
+        "text": "Priya Sharma replied to the customer"
+      },
+      {
+        "id": "e3",
+        "type": "resolved",
+        "time": "2026-11-25T11:00:00",
+        "text": "Status changed from Open to Resolved"
+      },
+      {
+        "id": "e4",
+        "type": "closed",
+        "time": "2026-11-26T09:00:00",
+        "text": "Status changed from Resolved to Closed"
+      }
+    ]
+  },
+  {
+    "id": "AV-992",
+    "customerId": "c6",
+    "subject": "Dark mode text not readable",
+    "summary": "In dark mode, grey labels on the reports page are hard to read.",
+    "category": "Technical Issue",
+    "priority": "Low",
+    "status": "Open",
+    "agentId": null,
+    "unread": false,
+    "createdAt": "2026-12-01T07:30:00",
+    "updatedAt": "2026-12-01T07:30:00",
+    "resolvedAt": null,
+    "messages": [
+      {
+        "id": "m1",
+        "type": "customer",
+        "author": "Kenji Tanaka",
+        "time": "2026-12-01T07:30:00",
+        "text": "In dark mode, the grey labels on the reports page are almost invisible."
+      }
+    ],
+    "activity": [
+      {
+        "id": "e1",
+        "type": "created",
+        "time": "2026-12-01T07:30:00",
+        "text": "Ticket created by Kenji Tanaka"
+      }
+    ]
+  },
+  {
+    "id": "AV-993",
+    "customerId": "c1",
+    "subject": "Upgrade to annual plan",
+    "summary": "Customer wanted to upgrade to the annual plan. The upgrade and discount were applied.",
+    "category": "Subscription",
+    "priority": "Low",
+    "status": "Resolved",
+    "agentId": "a1",
+    "unread": false,
+    "createdAt": "2026-11-26T11:00:00",
+    "updatedAt": "2026-12-01T08:15:00",
+    "resolvedAt": "2026-12-01T08:15:00",
+    "messages": [
+      {
+        "id": "m1",
+        "type": "customer",
+        "author": "Brenda Kim",
+        "time": "2026-11-26T11:00:00",
+        "text": "We'd like to switch to the annual plan. Is there a discount?"
+      },
+      {
+        "id": "m2",
+        "type": "agent",
+        "author": "John Doe",
+        "time": "2026-11-26T11:30:00",
+        "text": "Yes! The annual plan gives you 2 months free. I've applied it to your account."
+      },
+      {
+        "id": "m3",
+        "type": "system",
+        "author": "System",
+        "time": "2026-12-01T08:15:00",
+        "text": "Status changed from In Progress to Resolved"
+      }
+    ],
+    "activity": [
+      {
+        "id": "e1",
+        "type": "created",
+        "time": "2026-11-26T11:00:00",
+        "text": "Ticket created by Brenda Kim"
+      },
+      {
+        "id": "e2",
+        "type": "assigned",
+        "time": "2026-11-26T11:05:00",
+        "text": "Assigned to John Doe"
+      },
+      {
+        "id": "e3",
+        "type": "reply",
+        "time": "2026-11-26T11:30:00",
+        "text": "John Doe replied to the customer"
+      },
+      {
+        "id": "e4",
+        "type": "resolved",
+        "time": "2026-12-01T08:15:00",
+        "text": "Status changed from In Progress to Resolved"
+      }
+    ]
+  },
+  {
+    "id": "AV-994",
+    "customerId": "c4",
+    "subject": "API rate limit too low",
+    "summary": "Customer keeps hitting the API rate limit and wants a higher limit for their account.",
+    "category": "Technical Issue",
+    "priority": "High",
+    "status": "Waiting for Customer",
+    "agentId": "a3",
+    "unread": false,
+    "createdAt": "2026-11-29T15:00:00",
+    "updatedAt": "2026-11-30T12:00:00",
+    "resolvedAt": null,
+    "messages": [
+      {
+        "id": "m1",
+        "type": "customer",
+        "author": "Daniel Wright",
+        "time": "2026-11-29T15:00:00",
+        "text": "We keep hitting the API rate limit. Can it be increased for our account?"
+      },
+      {
+        "id": "m2",
+        "type": "agent",
+        "author": "Alex Carter",
+        "time": "2026-11-29T16:30:00",
+        "text": "Sure, could you share roughly how many requests per minute you need?"
+      },
+      {
+        "id": "m3",
+        "type": "note",
+        "author": "Alex Carter",
+        "time": "2026-11-30T12:00:00",
+        "text": "Enterprise plan allows up to 1000 req/min. Check their plan first."
+      }
+    ],
+    "activity": [
+      {
+        "id": "e1",
+        "type": "created",
+        "time": "2026-11-29T15:00:00",
+        "text": "Ticket created by Daniel Wright"
+      },
+      {
+        "id": "e2",
+        "type": "assigned",
+        "time": "2026-11-29T15:10:00",
+        "text": "Assigned to Alex Carter"
+      },
+      {
+        "id": "e3",
+        "type": "reply",
+        "time": "2026-11-29T16:30:00",
+        "text": "Alex Carter replied to the customer"
+      },
+      {
+        "id": "e4",
+        "type": "note",
+        "time": "2026-11-30T12:00:00",
+        "text": "Alex Carter added an internal note"
+      }
+    ]
+  }
+]

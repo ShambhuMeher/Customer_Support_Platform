@@ -1,0 +1,26 @@
+[
+  {
+    "id": "a1",
+    "name": "John Doe",
+    "role": "Support Lead",
+    "status": "online"
+  },
+  {
+    "id": "a2",
+    "name": "Priya Sharma",
+    "role": "Support Agent",
+    "status": "online"
+  },
+  {
+    "id": "a3",
+    "name": "Alex Carter",
+    "role": "Technical Support",
+    "status": "offline"
+  },
+  {
+    "id": "a4",
+    "name": "Maria Lopez",
+    "role": "Billing Specialist",
+    "status": "away"
+  }
+]

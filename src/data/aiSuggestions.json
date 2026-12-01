@@ -1,0 +1,54 @@
+{
+  "Billing": {
+    "steps": [
+      "Verify the transaction in the payment system",
+      "Check if both charges were processed successfully",
+      "Initiate a refund or credit if needed",
+      "Send a confirmation email with the refund timeline"
+    ],
+    "kb": [
+      { "id": "KB-1041", "title": "Duplicate Payment Handling" },
+      { "id": "KB-1072", "title": "Refund Process" }
+    ],
+    "reply": "Hi {name}, thanks for your patience. I've checked your billing history and started the correction. You'll see the refund on your statement within 5–7 business days."
+  },
+  "Technical Issue": {
+    "steps": [
+      "Ask for device, browser and app version",
+      "Try to reproduce the issue on staging",
+      "Check error logs for the customer's account",
+      "Escalate to engineering if it is a confirmed bug"
+    ],
+    "kb": [
+      { "id": "KB-2210", "title": "Collecting Debug Information" },
+      { "id": "KB-2304", "title": "Escalating Bugs to Engineering" }
+    ],
+    "reply": "Hi {name}, sorry for the trouble! Could you tell me your device, browser and app version? Meanwhile I've shared this with our engineering team so we can fix it quickly."
+  },
+  "Account & Login": {
+    "steps": [
+      "Confirm the customer's identity",
+      "Check the account status and login history",
+      "Send a new reset / verification link",
+      "Confirm the customer can log in"
+    ],
+    "kb": [
+      { "id": "KB-3105", "title": "Password Reset Troubleshooting" },
+      { "id": "KB-3112", "title": "Account Verification" }
+    ],
+    "reply": "Hi {name}, I've sent you a fresh link that is valid for 24 hours. Please try again and let me know if you can log in."
+  },
+  "Subscription": {
+    "steps": [
+      "Review the subscription and renewal history",
+      "Check the auto-renew setting and plan changes",
+      "Apply the plan change or refund if eligible",
+      "Confirm the new billing date with the customer"
+    ],
+    "kb": [
+      { "id": "KB-4020", "title": "Managing Auto-Renewal" },
+      { "id": "KB-4031", "title": "Plan Upgrades & Downgrades" }
+    ],
+    "reply": "Hi {name}, I've reviewed your subscription and made the change. Your next billing date and amount are now updated in your account settings."
+  }
+}
