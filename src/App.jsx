@@ -1,3 +1,4 @@
+import { Navigate, Route, Routes, useNavigate } from "react-router-dom";
 import { useTickets } from "./features/tickets/ticketStore";
 import { useKeyboardShortcuts } from "./hooks/useKeyboardShortcuts";
 import Sidebar from "./components/Sidebar";
@@ -9,16 +10,17 @@ import TicketDetails from "./pages/TicketDetails";
 import Customers from "./pages/Customers";
 
 function App() {
-  const { page, goTo, toggleTheme, toggleSidebar, setShortcutsOpen } = useTickets();
+  const navigate = useNavigate();
+  const { toggleTheme, toggleSidebar, setShortcutsOpen } = useTickets();
 
   useKeyboardShortcuts({
     "/": () => {
-      goTo("inbox");
+      navigate("/tickets");
       setTimeout(() => document.getElementById("ticket-search")?.focus(), 0);
     },
-    d: () => goTo("dashboard"),
-    i: () => goTo("inbox"),
-    c: () => goTo("customers"),
+    d: () => navigate("/dashboard"),
+    i: () => navigate("/tickets"),
+    c: () => navigate("/customers"),
     t: toggleTheme,
     "[": toggleSidebar,
     "?": () => setShortcutsOpen(true),
@@ -29,10 +31,14 @@ function App() {
       <Sidebar />
 
       <main className="main">
-        {page === "dashboard" && <Dashboard />}
-        {page === "inbox" && <TicketInbox />}
-        {page === "details" && <TicketDetails />}
-        {page === "customers" && <Customers />}
+        <Routes>
+          <Route path="/" element={<Navigate to="/tickets" replace />} />
+          <Route path="/dashboard" element={<Dashboard />} />
+          <Route path="/tickets" element={<TicketInbox />} />
+          <Route path="/tickets/:ticketId" element={<TicketDetails />} />
+          <Route path="/customers" element={<Customers />} />
+          <Route path="*" element={<Navigate to="/tickets" replace />} />
+        </Routes>
       </main>
 
       <Toast />

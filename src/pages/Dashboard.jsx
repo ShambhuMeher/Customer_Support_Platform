@@ -1,4 +1,5 @@
 import { AlarmClock, AlertTriangle, ArrowRight, CheckCircle2, CircleDot, Hourglass, Timer } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 import { useTickets } from "../features/tickets/ticketStore";
 import { PRIORITIES, STATUSES, DONE_STATUSES } from "../types";
 import { isToday, timeAgo } from "../utils/format";
@@ -86,7 +87,8 @@ function ColumnChart({ days }) {
 }
 
 function Dashboard() {
-  const { tickets, agents, currentAgent, getTicket, openTicket, goTo, updateFilter, clearFilters, loading } = useTickets();
+  const navigate = useNavigate();
+  const { tickets, agents, currentAgent, getTicket, openTicket, updateFilter, clearFilters, loading } = useTickets();
   const now = useNow(60000);
 
   const active = tickets.filter((t) => !DONE_STATUSES.includes(t.status));
@@ -118,7 +120,7 @@ function Dashboard() {
   function showInbox(name, value) {
     clearFilters();
     if (name) updateFilter(name, value);
-    goTo("inbox");
+    navigate("/tickets");
   }
 
   const show = (value) => (loading ? "–" : value);

@@ -12,23 +12,22 @@ import {
   Users,
 } from "lucide-react";
 import { useState } from "react";
+import { NavLink } from "react-router-dom";
 import { useTickets } from "../features/tickets/ticketStore";
 import Avatar from "./Avatar";
 import Popover from "./Popover";
 import Modal from "./Modal";
 
 const NAV_ITEMS = [
-  { page: "dashboard", label: "Dashboard", icon: LayoutDashboard },
-  { page: "inbox", label: "Tickets", icon: Inbox },
-  { page: "customers", label: "Customers", icon: Users },
+  { to: "/dashboard", label: "Dashboard", icon: LayoutDashboard },
+  { to: "/tickets", label: "Tickets", icon: Inbox },
+  { to: "/customers", label: "Customers", icon: Users },
 ];
 
 const AGENT_STATUSES = ["online", "away", "offline"];
 
 function Sidebar() {
   const {
-    page,
-    goTo,
     tickets,
     currentAgent,
     sidebarOpen,
@@ -64,21 +63,19 @@ function Sidebar() {
       <nav className="nav">
         {NAV_ITEMS.map((item) => {
           const Icon = item.icon;
-          const active = page === item.page || (item.page === "inbox" && page === "details");
 
           return (
-            <button
-              key={item.page}
-              className={`nav-item ${active ? "active" : ""}`}
-              onClick={() => goTo(item.page)}
+            <NavLink
+              key={item.to}
+              to={item.to}
+              className={({ isActive }) => `nav-item ${isActive ? "active" : ""}`}
               title={item.label}
               aria-label={item.label}
-              aria-current={active ? "page" : undefined}
             >
               <Icon size={19} />
               <span className="nav-label">{item.label}</span>
-              {item.page === "inbox" && unreadCount > 0 && <span className="nav-count">{unreadCount}</span>}
-            </button>
+              {item.to === "/tickets" && unreadCount > 0 && <span className="nav-count">{unreadCount}</span>}
+            </NavLink>
           );
         })}
 

@@ -1,4 +1,5 @@
 import { createContext, useContext, useEffect, useState } from "react";
+import { useNavigate } from "react-router-dom";
 import ticketsData from "../../data/tickets.json";
 import customersData from "../../data/customers.json";
 import agentsData from "../../data/agents.json";
@@ -59,6 +60,7 @@ function loadSaved() {
 const saved = loadSaved();
 
 export function TicketProvider({ children }) {
+  const navigate = useNavigate();
   const [tickets, setTickets] = useState(saved?.tickets || prepareTickets(ticketsData));
   const [customers, setCustomers] = useState(saved?.customers || customersData);
   const [agents, setAgents] = useState(saved?.agents || agentsData);
@@ -66,7 +68,6 @@ export function TicketProvider({ children }) {
 
   const [theme, setTheme] = useState(saved?.theme || "light");
   const [sidebarOpen, setSidebarOpen] = useState(saved?.sidebarOpen ?? false);
-  const [page, setPage] = useState("inbox");
   const [selectedTicketId, setSelectedTicketId] = useState(null);
   const [selectedCustomerId, setSelectedCustomerId] = useState(customersData[0].id);
   const [filters, setFilters] = useState(DEFAULT_FILTERS);
@@ -108,7 +109,6 @@ export function TicketProvider({ children }) {
 
   const toggleTheme = () => setTheme((t) => (t === "dark" ? "light" : "dark"));
   const toggleSidebar = () => setSidebarOpen((open) => !open);
-  const goTo = (newPage) => setPage(newPage);
 
   function markRead(ticketId) {
     setTickets((list) => list.map((t) => (t.id === ticketId && t.unread ? { ...t, unread: false } : t)));
@@ -121,12 +121,12 @@ export function TicketProvider({ children }) {
 
   function openTicket(ticketId) {
     selectTicket(ticketId);
-    setPage("details");
+    navigate(`/tickets/${ticketId}`);
   }
 
   function openCustomer(customerId) {
     setSelectedCustomerId(customerId);
-    setPage("customers");
+    navigate("/customers");
   }
 
   const updateFilter = (name, value) => setFilters((old) => ({ ...old, [name]: value }));
@@ -305,7 +305,6 @@ export function TicketProvider({ children }) {
     savedFilters,
     theme,
     sidebarOpen,
-    page,
     selectedTicketId,
     selectedCustomerId,
     filters,
@@ -319,7 +318,6 @@ export function TicketProvider({ children }) {
     showToast,
     toggleTheme,
     toggleSidebar,
-    goTo,
     selectTicket,
     openTicket,
     openCustomer,

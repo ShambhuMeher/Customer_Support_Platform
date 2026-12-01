@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Link, useParams } from "react-router-dom";
 import { ArrowLeft, Calendar, Inbox, Lock, RotateCcw, Tag } from "lucide-react";
 import { useTickets } from "../features/tickets/ticketStore";
 import { PRIORITIES, STATUSES } from "../types";
@@ -14,21 +15,12 @@ import ActivityTimeline from "../features/activity/ActivityTimeline";
 import AiSummary from "../features/ai/AiSummary";
 
 function TicketDetails() {
-  const {
-    selectedTicketId,
-    getTicket,
-    getCustomer,
-    agents,
-    goTo,
-    changeStatus,
-    changePriority,
-    assignAgent,
-    openCustomer,
-    markRead,
-  } = useTickets();
+  const { ticketId } = useParams();
+  const { getTicket, getCustomer, agents, changeStatus, changePriority, assignAgent, openCustomer, markRead } =
+    useTickets();
   const [confirmClose, setConfirmClose] = useState(false);
 
-  const ticket = getTicket(selectedTicketId);
+  const ticket = getTicket(ticketId);
 
   useEffect(() => {
     if (ticket?.unread) markRead(ticket.id);
@@ -41,11 +33,11 @@ function TicketDetails() {
           <div className="empty-icon">
             <Inbox size={26} />
           </div>
-          <h3>No ticket selected</h3>
-          <p>Pick a ticket from the inbox to see the conversation.</p>
-          <button className="btn btn-primary" onClick={() => goTo("inbox")}>
+          <h3>Ticket not found</h3>
+          <p>Ticket {ticketId} does not exist or was removed.</p>
+          <Link to="/tickets" className="btn btn-primary">
             Go to inbox
-          </button>
+          </Link>
         </div>
       </div>
     );
@@ -61,9 +53,9 @@ function TicketDetails() {
 
   return (
     <div className="page">
-      <button className="back-btn" onClick={() => goTo("inbox")}>
+      <Link to="/tickets" className="back-btn">
         <ArrowLeft size={16} /> Back to tickets
-      </button>
+      </Link>
 
       <div className="details-layout">
         <div className="details-main">
